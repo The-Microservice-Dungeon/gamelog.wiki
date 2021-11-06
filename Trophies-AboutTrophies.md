@@ -1,0 +1,1 @@
+In this section, we may collect details about the trophies which we create for the players.
