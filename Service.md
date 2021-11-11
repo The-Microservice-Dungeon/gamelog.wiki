@@ -17,3 +17,6 @@ Consider the following illustration:
 
 ![Illustration on the GameLog Concept](https://raw.githubusercontent.com/The-Microservice-Dungeon/gamelog/main/docs/diagrams/0_conceptual.png)
 
+## Lifecycle
+
+![Lifecycle](https://raw.githubusercontent.com/The-Microservice-Dungeon/gamelog/main/docs/diagrams/2_lifecycle.png)
