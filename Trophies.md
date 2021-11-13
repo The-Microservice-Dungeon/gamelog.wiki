@@ -3,9 +3,9 @@ In this section, we may collect details about the trophies which we create for t
 ## Trophies
 |Category|Tier|Name|Badge|Requirements to collect|
 |--------|----|----|-----|-----------------------|
-|Fighting|1|First Blood|![](assets/pictures/trophies/Fighting 1 - First Blood.png)|First enemy robot destroyed|
-|Fighting|2|Blood Thirst|![](assets/pictures/trophies/Fighting 2 - Blood Thirst.png)|Total of 10 enemy robots destroyed|
-|Fighting|3|Psychopath|![](assets/pictures/trophies/Fighting 3 - Psychopath.png)|Total of 25 enemy robots destroyed|
-|Trading|1|Businessman|![](assets/pictures/trophies/Trading 1 - Businessman.png)|Total of X earned|
-|Trading|2|Manager|![](assets/pictures/trophies/Trading 2 - Manager.png)|Total of Y earned|
-|Trading|3|Grand Nagus|![](assets/pictures/trophies/Trading 3 - Grand Nagus.png)|Total of Z earned|
+|Fighting|1|First Blood|<img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/Fighting%201%20-%20First%20Blood.png" width="400">|First enemy robot destroyed|
+|Fighting|2|Blood Thirst|<img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/Fighting%202%20-%20Blood%20Thirst.png" width="400">|Total of 10 enemy robots destroyed|
+|Fighting|3|Psychopath|<img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/Fighting%203%20-%20Psychopath.png" width="400">|Total of 25 enemy robots destroyed|
+|Trading|1|Businessman|<img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/Trading%201%20-%20Businessman.png" width="400">|Total of X earned|
+|Trading|2|Manager|<img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/Trading%202%20-%20Manager.png" width="400">|Total of Y earned|
+|Trading|3|Grand Nagus|<img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/Trading%203%20-%20Grand%20Nagus.png" width="400">|Total of Z earned|
