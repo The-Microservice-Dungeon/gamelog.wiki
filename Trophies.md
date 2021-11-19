@@ -9,3 +9,6 @@ In this section, we may collect details about the trophies which we create for t
 |Trading|1|Businessman|<img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/Trading%201%20-%20Businessman.png" width="400">|Total of X earned|
 |Trading|2|Manager|<img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/Trading%202%20-%20Manager.png" width="400">|Total of Y earned|
 |Trading|3|Grand Nagus|<img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/Trading%203%20-%20Grand%20Nagus.png" width="400">|Total of Z earned|
+|Traveling|1|Sputnik|<img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/Traveling%201%20-%20Sputnik.png" width="400">|Total of X traveled|
+|Traveling|2|Apollo 11|<img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/Traveling%202%20-%20Apollo%2011.png" width="400">|Total of Y traveled|
+|Traveling|3|Enterprise|<img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/Traveling%203%20-%20Enterprise.png" width="400">|Total of Z traveled|
