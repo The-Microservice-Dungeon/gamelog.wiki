@@ -7,3 +7,5 @@ There are multiple scoreboards:
   - Fighting
   - Mining
   - Trading
+
+The weighting for calculating the scores wont´t be changeable during the game.
