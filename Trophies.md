@@ -1,6 +1,8 @@
 In this section, we may collect details about the trophies which we create for the players.
 
 ## Trophies
+
+### Achievements
 |Category| Tier   |Name| Badge                                                                                                                                                                            | Requirements to collect            |
 |--------|--------|----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------|
 |Fighting| Bronze |First Blood| <img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/achievements/Fighting%20Bronze%20-%20First%20Blood.png" width="400">  | First enemy robot destroyed        |
@@ -12,3 +14,22 @@ In this section, we may collect details about the trophies which we create for t
 |Traveling| Bronze | Sputnik | <img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/achievements/Traveling%20Bronze%20-%20Sputnik.png" width="400">       | Traveled to first planet           |
 |Traveling| Silver |Apollo 11| <img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/achievements/Traveling%20Silver%20-%20Apollo%2011.png" width="400">   | Total of Y planets visited         |
 |Traveling| Gold   |Enterprise| <img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/achievements/Traveling%20Gold%20-%20Enterprise.png" width="400">      | Total of Z planets visited         |
+
+### Game Score Trophies
+| Category  | Rank         | Badge                                                                                                                                                                          | Requirements to collect               |
+|-----------|--------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------|
+| Game      | Third Place  | <img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/scoreboard/Game%20Score%20-%20Third%20Place.png" width="400">       | Rank 3rd on the Game Score Board      |
+| Game      | Second Place | <img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/scoreboard/Game%20Score%20-%20Second%20Place.png" width="400">      | Rank 2nd on the Game Score Board      |
+| Game      | First Place  | <img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/scoreboard/Game%20Score%20-%20First%20Place.png" width="400">       | Rank 1st on the Game Score Board      |
+| Fighting  | Third Place  | <img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/scoreboard/Fighting%20Score%20-%20Third%20Place.png" width="400">   | Rank 3rd on the Fighting Score Board  |
+| Fighting  | Second Place | <img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/scoreboard/Fighting%20Score%20-%20Second%20Place.png" width="400">  | Rank 2nd on the Fighting Score Board  |
+| Fighting  | First Place  | <img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/scoreboard/Fighting%20Score%20-%20First%20Place.png" width="400">   | Rank 1st on the Fighting Score Board  |
+| Mining    | Third Place  | <img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/scoreboard/Mining%20Score%20-%20Third%20Place.png" width="400">     | Rank 3rd on the Mining Score Board    |
+| Mining    | Second Place | <img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/scoreboard/Mining%20Score%20-%20Second%20Place.png" width="400">    | Rank 2nd on the Mining Score Board    |
+| Mining    | First Place  | <img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/scoreboard/Mining%20Score%20-%20First%20Place.png" width="400">     | Rank 1st on the Mining Score Board    |
+| Trading   | Third Place  | <img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/scoreboard/Trading%20Score%20-%20Third%20Place.png" width="400">    | Rank 3rd on the Trading Score Board   |
+| Trading   | Second Place | <img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/scoreboard/Trading%20Score%20-%20Second%20Place.png" width="400">   | Rank 2nd on the Trading Score Board   |
+| Trading   | First Place  | <img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/scoreboard/Trading%20Score%20-%20First%20Place.png" width="400">    | Rank 1st on the Trading Score Board   |
+| Traveling | Third Place  | <img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/scoreboard/Traveling%20Score%20-%20Third%20Place.png" width="400">  | Rank 3rd on the Traveling Score Board |
+| Traveling | Second Place | <img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/scoreboard/Traveling%20Score%20-%20Second%20Place.png" width="400"> | Rank 2nd on the Traveling Score Board |
+| Traveling | First Place  | <img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/scoreboard/Traveling%20Score%20-%20First%20Place.png" width="400">  | Rank 1st on the Traveling Score Board |
