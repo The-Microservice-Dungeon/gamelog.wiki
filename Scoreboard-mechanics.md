@@ -6,6 +6,7 @@ There are multiple scoreboards:
 - multiple scoreboards for the different event categories:
   - Fighting
   - Mining
+  - Traveling
   - Trading
 
 The weighting for calculating the scores wont´t be changeable during the game.
