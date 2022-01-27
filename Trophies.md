@@ -36,3 +36,6 @@ In this section, we may collect details about the trophies which we create for t
 | Traveling | Third Place  | <img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/scoreboard/Traveling%20Score%20-%20Third%20Place.png" width="400">  | Rank 3rd on the Traveling Score Board |
 | Traveling | Second Place | <img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/scoreboard/Traveling%20Score%20-%20Second%20Place.png" width="400"> | Rank 2nd on the Traveling Score Board |
 | Traveling | First Place  | <img src="https://raw.githubusercontent.com/wiki/The-Microservice-Dungeon/gamelog/assets/pictures/trophies/scoreboard/Traveling%20Score%20-%20First%20Place.png" width="400">  | Rank 1st on the Traveling Score Board |
+
+## Copyright notice
+The badges were designed by [André Hahn](https://github.com/ahahn94). They are made available under the Terms and Conditions of the Creative Commons CC BY-NC license.
